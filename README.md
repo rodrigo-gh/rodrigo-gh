@@ -68,9 +68,3 @@ Desenvolvedor de Sistemas
 - Pós-graduação em Programação para Dispositivos Móveis - UTFPR, 2026 a 2028.
 - Tecnólogo em Análise e Desenvolvimento de Sistemas - PUCPR, 2023 a 2025.
 - Bacharelado em Ciência da Computação - UDESC, 2019 a 2023, transferido.
-
-## GitHub
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=rodrigo-gh&layout=compact&theme=default&hide_border=true)
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=rodrigo-gh&show_icons=true&theme=default&hide_border=true)
